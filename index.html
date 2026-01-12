@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Borel&family=Hanuman:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=TASA+Orbiter:wght@400..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Borel&family=Hanuman:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=TASA+Orbiter:wght@400..800&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Borel&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Hanuman:wght@100..900&family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=TASA+Orbiter:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./css/main.css">
+</head>
+<body>
+    <header><strong>Mt Pleasant Animal Shelter</strong></header>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Navbar</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Pages
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./html/about.html">About</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="./html/volunteer.html">Volunteer</a></li>
+          </ul>
+        </li>
+
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+    <div class="row">
+        <div class="col">
+            <div id="carouselExampleCaptions" class="carousel slide">
+                <div class="carousel-indicators">
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+                    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="4" aria-label="Slide 5"></button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                    <img src="./images/Amber/Amber01.jpeg" class="d-block w-100" alt="Amber">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Amber</h5>
+                        <p>Whippet & Labrador Retriever Mix</p>
+                    </div>
+                    </div>
+                    <div class="carousel-item">
+                    <img src="./images/Angel/Angel01.jpeg" class="d-block w-100" alt="Angel">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Angel</h5>
+                        <p>Labrador Retriever Mix</p>
+                    </div>
+                    </div>
+                    <div class="carousel-item">
+                    <img src="./images/Boo/03.jpeg" class="d-block w-100" alt="Boo">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Boo</h5>
+                        <p> Boxer Mix </p>
+                    </div>
+                    </div>
+                    <div class="carousel-item">
+                    <img src="./images/Dodger/Dodger02.jpeg" class="d-block w-100" alt="Dodger">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Dodger</h5>
+                        <p>Domestic Short Hair Mix</p>
+                    </div>
+                    </div>
+                    <div class="carousel-item">
+                    <img src="./images/Zeke/03.jpeg" class="d-block w-100" alt="Zeke">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Zeke</h5>
+                        <p> Coonhound & American Foxhound Mix </p>
+                    </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+                </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <div class="row">
+                <h2>Available for Adoption</h2>
+                <div class="col">
+                    <div class="card" style="width: 18rem;">
+                    <img src="./images/Amber/02.jpeg" class="card-img-top" alt="Amber">
+                    <div class="card-body">
+                        <p class="card-text">Name: Amber <br>
+                    Breed: Whippet & Labrador Retriever Mix <br>
+                    • Adult, Female, Medium <br>
+                    HEALTH: <br>
+                    Vaccinations up to date, spayed / neutered. <br>
+                    About Amber <br>
+                    Primary Color: White <br> Secondary Color: Black <br> Age: 2yrs 2mths 0wks <br> Animal has been Spayed</p>
+                    </div>
+                    </div>
+
+                </div>
+                <div class="col">
+                    <div class="card" style="width: 18rem;">
+                    <img src="./images/Angel/02.jpeg" class="card-img-top" alt="Angel">
+                    <div class="card-body">
+                        <p class="card-text">Name: Angel <br>
+                    Breed: Labrador Retriever Mix <br>
+                    • Young Female Medium <br>
+                    HEALTH: <br>
+                    Vaccinations up to date, spayed / neutered. <br>
+                    About Angel <br>
+                    My litter was found dumped in a ditch. We were rescued but he couldn't keep us. He had nowhere 
+                    to keep us warm. I am sweet and a fast learner. I am pretty laid back for a puppy. <br> Primary Color: 
+                    Brown <br> Secondary Color: Black <br> Weight: 33.2lbs <br> Age: 0yrs 6mths 3wks <br> Animal has been Spayed</p>
+                    </div>
+                    </div>
+
+
+                </div>
+                <div class="col">
+                    <div class="card" style="width: 18rem;">
+                    <img src="./images/Boo/02.jpeg" class="card-img-top" alt="Boo">
+                    <div class="card-body">
+                        <p class="card-text">Name: Boo <br>
+                    Breed: Boxer Mix <br>
+                    • Adult Male Large <br>
+                    HOUSE-TRAINED <br>
+                    HEALTH: <br> Vaccinations up to date, spayed / neutered. <br>
+                    PREFERS A HOME WITHOUT Cats.
+                    </p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row">
+        <div class="col">
+            <div class="row">
+                <div class="col">
+                    <div class="card" style="width: 18rem;">
+                    <img src="./images/Dodger/Dodger02.jpeg" class="card-img-top" alt="Dodger">
+                    <div class="card-body">
+                        <p class="card-text">Name: Dodger <br>
+                    Breed: Domestic Short Hair Mix <br>
+                    • Adult Male Small <br>
+                    HEALTH: <br>
+                    Vaccinations up to date, spayed / neutered. <br>
+                    About Dodger <br>
+                    Hanging out at the golf course was fun, but it's a lot nicer inside! I've been here a few months and 
+                    made new friends, but now I'm ready to find the right people to take me home. <br> Primary Color: Black <br> 
+                    Secondary Color: White <br> Age: 6yrs 9mths 1wks <br> Animal has been Neutered
+                    </p>
+                    </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card" style="width: 18rem;">
+                    <img src="./images/Zeke/02.jpeg" class="card-img-top" alt="Zeke">
+                    <div class="card-body">
+                        <p class="card-text">Name: Zeke <br>
+                    Breed: Coonhound & American Foxhound Mix <br> 
+                    • Adult Male Medium <br>
+                    HOUSE-TRAINED <br>
+                    HEALTH: <br>
+                    Vaccinations up to date, spayed / neutered. <br>
+                    About Zeke <br>
+                    I am a very playful dog who is house trained and great with children. I get along with cats, male and 
+                    female dogs. I am very Affectionate. I am here looking for a very special family so I can Love them 
+                    and they can love me back. <br> Primary Color: Black <br> Secondary Color: Brown <br> Weight: 50.4lbs <br> Age: 4yrs 
+                    9mths 4wks <br> Animal has been Neutered
+                    </p>
+                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+Hours: OPEN 11:30 – 5:30 TUESDAYS, WEDNESDAYS AND THURSDAYS OR BY APPOINTMENT <br>
+Phone: <a href="tel:+6157735533">(615) 773-5533</a> <br>
+Address: 115 Industrial Drive <br>
+Mt Pleasant, TN 37122 <br>
+Volunteer Coordinator: Ashley Smith <a href="mailto:">ASmith@shelter.com</a> <br> 
+</footer>
+
+</body>
+</html>
